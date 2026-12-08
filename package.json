@@ -1,0 +1,15 @@
+{
+  "name": "insta-auto-dm",
+  "version": "1.0.0",
+  "description": "Free self-hosted Instagram Comment-to-DM & Follow-Gate automation using Meta Graph API",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1"
+  }
+}
